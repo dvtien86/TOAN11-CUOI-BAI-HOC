@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHẦN 6 · PHÉP TÍNH LUỸ THỪA · ĐỀ 1 - Luyện tập</title>
+<style>:root{--m:#1E3A8A}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{--n:#1C7378;margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:#1E1A1B;font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body.luyen-tap{--n:#2C5D96}body.lam-bai{--n:#BA3A2C}body.trinh-chieu{--n:#8D3567}
+.khung{max-width:900px;margin:0 auto;padding:0 14px}
+.dau{position:sticky;top:0;z-index:20;background:var(--n);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dau .khung{display:flex;align-items:center;gap:10px;min-height:54px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.dau h1{font-size:1.02rem;margin:0;flex:1 1 12em;line-height:1.3}
+.ve{color:#fff;text-decoration:none;font-size:1.4rem;padding:2px 8px}
+#cong-cu{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #E0A100;outline-offset:1px}
+#cong-cu button{background:rgba(255,255,255,.17);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:4px 11px;font-size:.88rem;min-height:34px}
+#cong-cu button[aria-pressed=true]{background:#fff;color:var(--n)}
+.dongho{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+.phan{font-size:1.05rem;margin:26px 0 8px;color:var(--n)}
+.cau{background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:12px 16px 14px;margin:12px 0;scroll-margin-top:80px}
+.cau header{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.so{font-weight:700;color:var(--n)}
+.muc{font-size:.76rem;border-radius:20px;padding:1px 10px;background:#eef;color:#334}
+.mN{background:#E3F4E6;color:#1D5A2A}.mH{background:#E3EEFB;color:#1E4B7E}.mV{background:#FDF0D8;color:#7A4B00}.mC{background:#FBE3E0;color:#8E261B}
+.hinh{display:block;text-align:center;margin:10px 0;overflow-x:auto}
+.hinh svg,.hinh img{max-width:100%;height:auto;display:inline-block;vertical-align:middle}
+.p .hinh{margin:0}
+.kem{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.kem>div:last-child{max-width:min(360px,44vw)}
+.giua{text-align:center}.cuon{display:block;overflow-x:auto;margin:10px 0}
+.bang{border-collapse:collapse;margin:0 auto}.bang td{border:1px solid #9aa;padding:4px 10px;text-align:center}
+.rieng{list-style:none}
+.pa{display:grid;gap:8px;margin-top:10px}.cot4{grid-template-columns:repeat(4,1fr)}.cot2{grid-template-columns:1fr 1fr}
+.p{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;color:inherit;border:1.5px solid #c9d3d6;border-radius:10px;padding:8px 12px;min-height:46px;min-width:0}
+.p>span{min-width:0;overflow-x:auto;overflow-y:hidden;flex:1}
+.p>b{flex:none;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#eef2f3;font-size:.88rem}
+.p.chon,.nut2 .chon{border-color:var(--n);background:color-mix(in srgb,var(--n) 12%,#fff)}.p.chon>b{background:var(--n);color:#fff}
+.dung{border-color:#217A3A!important;background:#E4F5E8!important;color:#124a22!important}.sai{border-color:#B3261E!important;background:#FBE5E3!important;color:#7c1711!important}
+.y{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #e3e8ea;padding:8px 0}.y>span:first-child{min-width:0;overflow-x:auto;overflow-y:hidden}
+.nut2{display:flex;gap:6px;flex:none}.nut2 button{border:1.5px solid #c9d3d6;background:#fff;color:inherit;border-radius:8px;min-width:58px;min-height:40px}
+.ngan{margin-top:10px}.ngan input{width:9em;font-size:1.1rem;padding:6px 10px;border:1.5px solid #9fb0b4;border-radius:8px;text-align:center}
+.tl{width:100%;margin-top:10px;border:1.5px solid #9fb0b4;border-radius:8px;padding:8px}
+.cc{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.cc button,.nutto{border:1.5px solid var(--n);color:var(--n);background:#fff;border-radius:8px;padding:5px 13px;font-size:.92rem;min-height:38px}
+.cc .kt,.nutto{background:var(--n);color:#fff}
+.bao{margin:8px 0 0;font-weight:600}.bao:empty{display:none}
+.lg{margin-top:10px;padding:10px 14px;border-radius:10px;background:#F6F8F2;border:1px solid #d9e0cc;overflow-x:auto}
+.loi-hinh{color:#B3261E}
+mjx-container[display=true]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.bangso{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.bangso button{min-width:40px;height:38px;border-radius:8px;border:1.5px solid #c9d3d6;background:#fff;color:inherit}.bangso .day{background:color-mix(in srgb,var(--n) 18%,#fff);border-color:var(--n)}.bangso .nay{outline:3px solid var(--n);outline-offset:1px}
+.bangso i{font-style:normal;align-self:center;font-weight:700;color:var(--n);margin:0 2px 0 6px}
+.dieu{display:flex;justify-content:space-between;gap:10px;margin:14px 0}
+.the{background:#fff;border-radius:14px;padding:18px;margin:18px 0;border:1px solid #d5dfe1}.the h2{margin-top:0}.the label{display:block;margin:10px 0;font-weight:600}.the input{display:block;width:100%;padding:9px 12px;border:1.5px solid #9fb0b4;border-radius:8px;font-weight:400;margin-top:4px}
+.diem{font-size:2rem;font-weight:800;color:var(--n);margin:.2em 0}
+footer{text-align:center;color:#566;font-size:.9rem;padding:20px 14px 34px}
+/* trình chiếu */
+body.trinh-chieu{--co:1.5;overflow:hidden;background:#fff}
+.trinh-chieu footer,.trinh-chieu .phan{display:none}
+.trinh-chieu #than{max-width:none;padding:0 3vw;height:calc(100dvh - 60px);overflow:auto;position:relative}
+.trinh-chieu .dau .khung{max-width:none}
+.trinh-chieu .cau{display:none;border:0;border-radius:0;font-size:calc(17px*var(--co));padding:12px 0 70px;max-width:1500px;margin:0 auto}
+.trinh-chieu .cau.nay{display:block}
+.trinh-chieu .cc button,.trinh-chieu .muc{font-size:1rem}
+.trinh-chieu .cc{position:relative;z-index:6}
+.trinh-chieu .p>b{width:1.7em;height:1.7em}
+#ve{position:absolute;left:0;top:0;z-index:5;pointer-events:none;touch-action:none}#ve.bat{pointer-events:auto;cursor:crosshair}
+@media(max-width:640px){body{font-size:16px}.cot4{grid-template-columns:1fr 1fr}.cot2{grid-template-columns:1fr}.kem{grid-template-columns:1fr}.kem>div:last-child{max-width:100%}.y{flex-wrap:wrap}.cau{padding:10px 12px}.trinh-chieu .cau{font-size:calc(12.5px*var(--co))}}
+@media print{.dau,.cc,footer,.bangso,.dieu{display:none}.cau{break-inside:avoid;border:0}}
+/*giao-dien-xanh-dam*/
+body{background:#0B1F4A}
+.dau{background:#07163A;border-bottom:3px solid var(--n)}
+.phan{color:#fff}
+.bangso i{color:#fff}
+footer{color:#BFDBFE}
+body.trinh-chieu{background:#0B1F4A}
+.trinh-chieu .cau{background:#fff;border-radius:14px;padding:16px 20px 70px;margin-top:14px}
+.cau{overflow-x:auto}
+@media(max-width:640px){.bang td{padding:3px 5px;font-size:.84em}.p{font-size:.94em}}
+</style>
+<script>
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],
+macros:{heva:['\\left\\{\\begin{aligned}#1\\end{aligned}\\right.',1],hoac:['\\left[\\begin{aligned}#1\\end{aligned}\\right.',1],vv:['\\overrightarrow{#1}',1],vec:['\\overrightarrow{#1}',1],wideparen:['\\overset{\\frown}{#1}',1],parallelogram:'\\unicode{x25B1}'}},
+chtml:{mtextInheritFont:true},options:{ignoreHtmlClass:'khong-toan',enableMenu:true}};
+</script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+</head>
+<body class="luyen-tap">
+<header class="dau"><div class="khung"><a class="ve" href="../index.html" aria-label="Về danh sách đề">←</a><h1>PHẦN 6 · PHÉP TÍNH LUỸ THỪA · ĐỀ 1</h1><div id="cong-cu"></div></div></header>
+<main class="khung" id="than">
+<h2 class="phan">PHẦN I. Trắc nghiệm nhiều lựa chọn</h2>
+<section class="cau" id="c1" data-n="1" data-loai="mc" data-da="D"><header><span class="so">Câu 1</span></header><div class="de">Nếu $(a-2)^{\frac14}&lt;(a-2)^{\frac13}$ thì khẳng định nào sau đây là đúng?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$2&lt;a&lt;3$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$a&gt;2$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$a&lt;3$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$a&gt;3$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đặt $t=a-2&gt;0$. Bất đẳng thức $t^{\frac14}&lt;t^{\frac13}$ đúng khi $t&gt;1$ (cơ số lớn hơn $1$, số mũ lớn hơn cho giá trị lớn hơn), tức $a&gt;3$.</div></section>
+<section class="cau" id="c2" data-n="2" data-loai="mc" data-da="A"><header><span class="so">Câu 2</span></header><div class="de">Với $a$ là số thực dương tùy ý, $\sqrt[14]{a}$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$a^{\frac1{14}}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$a^{\sqrt{14}}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$a^{14}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\sqrt{a^{14}}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\sqrt[14]{a}=a^{\frac1{14}}$ với $a&gt;0$.</div></section>
+<section class="cau" id="c3" data-n="3" data-loai="mc" data-da="A"><header><span class="so">Câu 3</span></header><div class="de">Với $a$ là số thực dương tùy ý, tích $a^2\cdot a^{\frac13}$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$a^{\frac73}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$a^{\frac23}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$a^{\frac53}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$a^{\frac43}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $a^2\cdot a^{\frac13}=a^{2+\frac13}=a^{\frac73}$.</div></section>
+<section class="cau" id="c4" data-n="4" data-loai="mc" data-da="B"><header><span class="so">Câu 4</span></header><div class="de">Cho các số dương $a\ne1$ và các số thực $\alpha$, $\beta$. Đẳng thức nào sau đây là sai?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$a^\alpha\cdot a^\beta=a^{\alpha+\beta}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$a^\alpha\cdot a^\beta=a^{\alpha\beta}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\dfrac{a^\alpha}{a^\beta}=a^{\alpha-\beta}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$(a^\alpha)^\beta=a^{\alpha\beta}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $a^\alpha\cdot a^\beta=a^{\alpha+\beta}$, không phải $a^{\alpha\beta}$; đẳng thức ở phương án B sai, các đẳng thức còn lại đúng.</div></section>
+<section class="cau" id="c5" data-n="5" data-loai="mc" data-da="D"><header><span class="so">Câu 5</span></header><div class="de">Cho $x&gt;0$. Viết biểu thức $\sqrt[5]{x^7}:\sqrt{x}$ dưới dạng lũy thừa với số mũ hữu tỉ.</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$x^{\frac97}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$x^{\frac95}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$x^{\frac7{10}}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$x^{\frac9{10}}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\sqrt[5]{x^7}:\sqrt{x}=x^{\frac75-\frac12}=x^{\frac9{10}}$.</div></section>
+<section class="cau" id="c6" data-n="6" data-loai="mc" data-da="B"><header><span class="so">Câu 6</span></header><div class="de">Viết biểu thức $P=\dfrac{a^2a^{\frac52}\sqrt[3]{a^4}}{\sqrt[6]{a^7}}$, $(a&gt;0)$ dưới dạng lũy thừa với số mũ hữu tỉ.</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$P=a^5$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$P=a^{\frac{14}{3}}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$P=a^4$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$P=a^{\frac{13}{3}}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $P=a^{2+\frac52+\frac43-\frac76}=a^{\frac{14}{3}}$.</div></section>
+<section class="cau" id="c7" data-n="7" data-loai="mc" data-da="A"><header><span class="so">Câu 7</span></header><div class="de">So sánh ba số: $(0{,}2)^{0{,}3}$, $(0{,}7)^{3{,}2}$ và $(\sqrt3)^{0{,}2}$ ta được</div><div class="pa cot2" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$(0{,}7)^{3{,}2}&lt;(0{,}2)^{0{,}3}&lt;(\sqrt3)^{0{,}2}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$(0{,}2)^{0{,}3}&lt;(0{,}7)^{3{,}2}&lt;(\sqrt3)^{0{,}2}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$(\sqrt3)^{0{,}2}&lt;(0{,}2)^{0{,}3}&lt;(0{,}7)^{3{,}2}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$(0{,}2)^{0{,}3}&lt;(\sqrt3)^{0{,}2}&lt;(0{,}7)^{3{,}2}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $(\sqrt3)^{0{,}2}=3^{0{,}1}&gt;1$, còn hai số kia nhỏ hơn $1$. Lại có $(0{,}7)^{3{,}2}\approx0{,}32&lt;(0{,}2)^{0{,}3}\approx0{,}62$. Vậy $(0{,}7)^{3{,}2}&lt;(0{,}2)^{0{,}3}&lt;(\sqrt3)^{0{,}2}$.</div></section>
+<section class="cau" id="c8" data-n="8" data-loai="mc" data-da="B"><header><span class="so">Câu 8</span></header><div class="de">Biểu thức $K=\sqrt[3]{\dfrac23\sqrt[3]{\dfrac23\sqrt{\dfrac23}}}$ viết dưới dạng luỹ thừa với số mũ hữu tỉ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\left(\dfrac23\right)^{\frac5{18}}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\left(\dfrac23\right)^{\frac12}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\left(\dfrac23\right)^{\frac18}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\left(\dfrac23\right)^{\frac16}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\sqrt{\dfrac23}=\left(\dfrac23\right)^{\frac12}$; $\sqrt[3]{\dfrac23\cdot\left(\dfrac23\right)^{\frac12}}=\left(\dfrac23\right)^{\frac12}$; lấy căn bậc ba của $\dfrac23\cdot\left(\dfrac23\right)^{\frac12}$ lại được $\left(\dfrac23\right)^{\frac12}$.</div></section>
+<section class="cau" id="c9" data-n="9" data-loai="mc" data-da="C"><header><span class="so">Câu 9</span></header><div class="de">Cho biểu thức $P=\sqrt{x}\cdot\sqrt[3]{x}\cdot\sqrt[6]{x^4}$, $(x&gt;0)$. Mệnh đề nào dưới đây đúng?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$P=x^{\frac23}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$P=x^{\frac52}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$P=x^{\frac32}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$P=x^{\frac25}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $P=x^{\frac12+\frac13+\frac46}=x^{\frac32}$.</div></section>
+<section class="cau" id="c10" data-n="10" data-loai="mc" data-da="D"><header><span class="so">Câu 10</span></header><div class="de">Cho $x&gt;0$. Viết biểu thức $\sqrt[5]{x^7}:\sqrt{x}$ dưới dạng lũy thừa với số mũ hữu tỉ.</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$x^{\frac97}$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$x^{\frac95}$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$x^{\frac7{10}}$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$x^{\frac9{10}}$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\sqrt[5]{x^7}:\sqrt{x}=x^{\frac75-\frac12}=x^{\frac9{10}}$ (câu này trùng với Câu 5 trong đề gốc).</div></section>
+<section class="cau" id="c11" data-n="11" data-loai="mc" data-da="C"><header><span class="so">Câu 11</span></header><div class="de">Cho $a$, $b$ là các số thực dương và thỏa mãn $a=5^x$, $b=3^x$. Giá trị của biểu thức $P=25^x+15^x+27^x$ bằng</div><div class="pa cot2" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$P=a^3+ab+b^2$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$P=a^2b^2+ab+b^2$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$P=a^2+ab+b^3$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$P=ab^3+ab+b^2$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $25^x=(5^x)^2=a^2$, $15^x=5^x\cdot3^x=ab$, $27^x=(3^x)^3=b^3$ nên $P=a^2+ab+b^3$.</div></section>
+<section class="cau" id="c12" data-n="12" data-loai="mc" data-da="C"><header><span class="so">Câu 12</span></header><div class="de">Rút gọn biểu thức $A=\dfrac{\sqrt[3]{a^5}\cdot a^{\frac73}}{a^4\cdot\sqrt[7]{a^{-2}}}$ với $a&gt;0$ ta được kết quả $A=a^{\frac mn}$, trong đó $m,n\in\mathbb{N}^*$ và $\dfrac mn$ là phân số tối giản. Khẳng định nào sau đây đúng?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$3m^2-2n=2$.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$m^2+n^2=43$.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$2m^2+n=15$.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$m^2+n^2=25$.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $A=a^{\frac53+\frac73-4+\frac27}=a^{\frac27}$ nên $m=2$, $n=7$ và $2m^2+n=8+7=15$.</div></section>
+<h2 class="phan">PHẦN II. Trắc nghiệm đúng/sai</h2>
+<section class="cau" id="c13" data-n="13" data-loai="tf" data-da="SSDS"><header><span class="so">Câu 1</span></header><div class="de">Cho biểu thức $A=\left(\dfrac{a^{\sqrt5}}{b^{\sqrt5-2}}\right)^{\sqrt5+2}\cdot\dfrac{a^{-2-\sqrt5}}{b^{-1}}$ với $a,b&gt;0$. Vậy</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Sau khi rút gọn, thì biểu thức $A$ chỉ chứa biến $b$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Với $a=2$, $b=1+5\sqrt2$ thì $A=\dfrac{113}{3}$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Khi $A=a^m\cdot b^n$ thì $m+n=3+\sqrt5$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Khi $A=a^m\cdot b^n$ thì $m-n=2+\sqrt5$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Số mũ của $a$ là $\sqrt5(\sqrt5+2)-2-\sqrt5=3+\sqrt5$; số mũ của $b$ là $-(\sqrt5-2)(\sqrt5+2)+1=0$. Vậy $A=a^{3+\sqrt5}$, chỉ chứa biến $a$ nên a) sai. Với $a=2$ thì $A=2^{3+\sqrt5}\approx37{,}71\ne\dfrac{113}{3}$ nên b) sai. c) đúng vì $m=3+\sqrt5$, $n=0$. d) sai vì $m-n=3+\sqrt5$.</div></section>
+<section class="cau" id="c14" data-n="14" data-loai="tf" data-da="DSDS"><header><span class="so">Câu 2</span></header><div class="de">Cho biểu thức $B=\dfrac{a^{\frac13}\left(a^{\frac12}-a^{\frac52}\right)}{a^{\frac14}\left(a^{\frac7{12}}-a^{\frac{19}{12}}\right)}$ với $a&gt;0$.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Sau khi rút gọn, thì biểu thức $B=k+a^m$, $(k,m&gt;0)$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Với $a=4+\sqrt5$ thì $B=6+3\sqrt5$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> $\dfrac{B}{1-a^2}=\dfrac1{1-a}$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Với $a_1$, $a_2$ là 2 nghiệm của $B^2=4$ thì $\dfrac1{x_1}+\dfrac1{x_2}=23$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Tử số bằng $a^{\frac56}(1-a^2)$, mẫu số bằng $a^{\frac56}(1-a)$ nên $B=1+a$. a) đúng với $k=m=1$. b) sai vì $B=5+\sqrt5$. c) đúng (với $a\ne1$). d) sai: $B^2=4$ với $a&gt;0$ chỉ cho nghiệm duy nhất $a=1$ (đề gốc viết $x_1,x_2$ thay cho $a_1,a_2$ và khẳng định có 2 nghiệm là không đúng).</div></section>
+<section class="cau" id="c15" data-n="15" data-loai="tf" data-da="SSDD"><header><span class="so">Câu 3</span></header><div class="de">Cho biểu thức $P=\dfrac{a^{\frac13}\sqrt{b}+b^{\frac13}\sqrt{a}}{\sqrt[6]{a}+\sqrt[6]{b}}-\sqrt[3]{ab}$ với $a,b&gt;0$.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> $P=a+2b$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Với $a=\sqrt5$, $b=\sqrt3$ thì $P=\sqrt5+2\sqrt3$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> $P=k$ ($k$ là hằng số).</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Với $a=\sqrt{22}$, $b=4$ thì $P=0$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đặt $u=\sqrt[6]{a}$, $v=\sqrt[6]{b}$ thì phân thức bằng $\dfrac{u^2v^3+v^2u^3}{u+v}=u^2v^2=\sqrt[3]{ab}$, nên $P=0$ với mọi $a,b&gt;0$. Vậy a), b) sai; c), d) đúng.</div></section>
+<section class="cau" id="c16" data-n="16" data-loai="tf" data-da="DSSD"><header><span class="so">Câu 4</span></header><div class="de">Cho các biểu thức $A=\sqrt{2\cdot\sqrt[3]{2\cdot\sqrt[4]{2}}}$, $B=\sqrt[24]{2^5}\cdot\dfrac1{\sqrt{2^{-1}}}$. Vậy</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> $A=2^{\frac ab}$ ($\dfrac ab$ là phân số tối giản), khi đó $a+b=41$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> $B=2^{\frac ab}$ ($\dfrac ab$ là phân số tối giản), khi đó $a+b=31$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> $A-B\sqrt5=\sqrt5$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> $A\cdot B=2^{\frac mn}$ ($\dfrac mn$ là phân số tối giản), khi đó $m+n=29$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $A=2^{\frac12\left(1+\frac13\left(1+\frac14\right)\right)}=2^{\frac{17}{24}}$ và $B=2^{\frac5{24}+\frac12}=2^{\frac{17}{24}}$. a) đúng vì $17+24=41$. b) sai vì $a+b=41$. c) sai vì $A-B\sqrt5=A(1-\sqrt5)\ne\sqrt5$. d) đúng vì $A\cdot B=2^{\frac{17}{12}}$ và $17+12=29$.</div></section>
+<h2 class="phan">PHẦN III. Trả lời ngắn</h2>
+<section class="cau" id="c17" data-n="17" data-loai="sa" data-da="-10"><header><span class="so">Câu 1</span></header><div class="de">Tính giá trị của biểu thức $P=\dfrac{2^3\cdot2^{-1}+5^{-3}\cdot5^4}{10^{-3}:10^{-2}-0{,}1^0}$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 1"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Tử số bằng $4+5=9$; mẫu số bằng $10^{-1}-1=-0{,}9$. Vậy $P=\dfrac9{-0{,}9}=-10$.</div></section>
+<section class="cau" id="c18" data-n="18" data-loai="sa" data-da="100"><header><span class="so">Câu 2</span></header><div class="de">Cho biểu thức sau $B=\dfrac{a^{\frac43}\left(a^{-\frac13}+a^{\frac23}\right)}{a^{\frac14}\left(a^{\frac34}+a^{-\frac14}\right)}$ với $a&gt;0$. Tính $B$ khi $a=100$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 2"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Tử số bằng $a+a^2$, mẫu số bằng $a+1$ nên $B=\dfrac{a+a^2}{a+1}=a$. Với $a=100$ thì $B=100$.</div></section>
+<section class="cau" id="c19" data-n="19" data-loai="sa" data-da="5"><header><span class="so">Câu 3</span></header><div class="de">Biết $4^x+4^{-x}=23$, tính giá trị biểu thức $P=2^x+2^{-x}$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 3"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $P^2=4^x+4^{-x}+2=25$ và $P&gt;0$ nên $P=5$.</div></section>
+<section class="cau" id="c20" data-n="20" data-loai="sa" data-da="57,9"><header><span class="so">Câu 4</span></header><div class="de">Giả sử số tiền gốc là $A$, lãi suất là $r\%$/ kì hạn gửi (có thể là tháng, quý hay năm) thì tổng số tiền nhận được cả gốc và lãi sau $n$ kì hạn gửi là $A(1+r)^n$. Bà Hạnh gửi 50 triệu vào tài khoản định kỳ tính lãi kép với lãi suất là $8\%$/ năm. Tính số tiền lãi thu được sau 10 năm (làm tròn đến hàng phần mười).</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 4"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Số tiền lãi là $50(1{,}08)^{10}-50\approx57{,}9$ triệu đồng.</div></section>
+<section class="cau" id="c21" data-n="21" data-loai="sa" data-da="17"><header><span class="so">Câu 5</span></header><div class="de">Số lượng của loại vi khuẩn A trong một phòng thí nghiệm được tính theo công thức $s(t)=s(0)\cdot2^t$, trong đó $s(0)$ là số lượng vi khuẩn A lúc ban đầu, $s(t)$ là số lượng vi khuẩn A có sau $t$ phút. Biết sau 3 phút thì số lượng vi khuẩn A là 625 con. Hỏi sau bao nhiêu phút, kể từ lúc ban đầu, số lượng vi khuẩn A là 10 triệu con?</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 5"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $s(0)=\dfrac{625}{2^3}=78{,}125$. Cần $78{,}125\cdot2^t=10^7$, tức $2^t=128000$, $t=\log_2 128000\approx17{,}0$ phút (đề gốc không nêu yêu cầu làm tròn; đáp số lấy xấp xỉ $17$ phút).</div></section>
+<section class="cau" id="c22" data-n="22" data-loai="sa" data-da="0,25"><header><span class="so">Câu 6</span></header><div class="de">Biết $9^\alpha=\dfrac12$. Tính $B=(3^\alpha+3^{-\alpha})^2-(81^\alpha+81^{-\alpha})$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 6"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $3^\alpha=\dfrac1{\sqrt2}$, $3^{-\alpha}=\sqrt2$ nên $(3^\alpha+3^{-\alpha})^2=\left(\dfrac3{\sqrt2}\right)^2=\dfrac92$. Lại có $81^\alpha=(9^\alpha)^2=\dfrac14$, $81^{-\alpha}=4$. Vậy $B=\dfrac92-\dfrac{17}{4}=\dfrac14=0{,}25$.</div></section>
+</main>
+<footer></footer>
+<script id="du-lieu" type="application/json">{"ban": "luyen-tap", "ma": "t11-p06-b01-de1", "ten": "PHẦN 6 · PHÉP TÍNH LUỸ THỪA · ĐỀ 1", "phut": 45, "gas": "", "tong": 10.0, "coTuLuan": false}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('du-lieu').textContent),than=document.getElementById('than'),cc=document.getElementById('cong-cu');
+var CAU=[].slice.call(document.querySelectorAll('.cau'));
+var KHOA='de-toan:'+location.pathname+':'+D.ma+':'+D.ban;
+function doc(){try{return JSON.parse(localStorage.getItem(KHOA)||'null')}catch(e){return null}}
+function ghi(o){try{localStorage.setItem(KHOA,JSON.stringify(o))}catch(e){}}
+function tao(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function nut(x,f,cha,c){var b=tao('button',c,x);b.type='button';b.addEventListener('click',f);(cha||cc).append(b);return b}
+function so(v){return String(v).replace(/\s/g,'').replace('−','-').replace(',','.')}
+function bang(a,b){a=so(a);b=so(b);if(a==='')return false;return a===b||(!isNaN(a)&&!isNaN(b)&&Math.abs(a-b)<1e-9)}
+/* đọc / đặt câu trả lời của một câu */
+function lay(c){var l=c.dataset.loai,x;
+  if(l==='mc'){x=c.querySelector('.p.chon');return x?x.dataset.k:''}
+  if(l==='tf')return [].map.call(c.querySelectorAll('.y'),function(y){var b=y.querySelector('.chon');return b?b.dataset.k:'-'}).join('');
+  x=c.querySelector('input,textarea');return x?x.value.trim():''}
+function dat(c,v){var l=c.dataset.loai;if(!v)return;
+  if(l==='mc'){var p=c.querySelector('.p[data-k="'+v+'"]');if(p)p.classList.add('chon')}
+  else if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){var b=y.querySelector('[data-k="'+v[i]+'"]');if(b)b.classList.add('chon')});
+  else c.querySelector('input,textarea').value=v}
+function daLam(c){var v=lay(c);return c.dataset.loai==='tf'?/[DS]/.test(v):v!==''}
+function diemCau(l,v,k){
+  if(l==='mc')return v===k?.25:0;
+  if(l==='sa')return bang(v,k)?.5:0;
+  if(l==='tf'){var n=0;for(var i=0;i<4;i++)n+=v[i]===k[i];return [0,.1,.25,.5,1][n]}
+  return 0}
+function chuDA(l,k){return l==='tf'?k.split('').map(function(x,i){return 'abcd'[i]+') '+(x==='D'?'Đúng':'Sai')}).join(' · '):k}
+/* tô đúng/sai; lo = lộ cả đáp án đúng */
+function to(c,lo){var l=c.dataset.loai,k=c.dataset.da,v=lay(c);
+  if(l==='mc')c.querySelectorAll('.p').forEach(function(p){p.classList.toggle('dung',p.dataset.k===k&&(lo||v===k));p.classList.toggle('sai',p.dataset.k===v&&v!==k)});
+  if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){y.querySelectorAll('button').forEach(function(b){var ch=b.classList.contains('chon');b.classList.toggle('dung',b.dataset.k===k[i]&&(lo||ch));b.classList.toggle('sai',ch&&b.dataset.k!==k[i])})});
+  if(l==='sa'){var i=c.querySelector('input');i.classList.toggle('dung',bang(v,k));i.classList.toggle('sai',v!==''&&!bang(v,k))}}
+function boTo(c){c.querySelectorAll('.dung,.sai').forEach(function(x){x.classList.remove('dung','sai')});var b=c.querySelector('.bao');if(b)b.textContent=''}
+function dungHet(c){var l=c.dataset.loai;return l==='tf'?lay(c)===c.dataset.da:l==='sa'?bang(lay(c),c.dataset.da):lay(c)===c.dataset.da}
+var khoa=false,saiKhiDoi=function(){};
+than.addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;var c=b.closest('.cau');if(!c)return;
+  if(b.classList.contains('p')){
+    if(khoa||c.dataset.xong)return;
+    c.querySelectorAll('.p').forEach(function(x){x.classList.toggle('chon',x===b)});
+    if(D.ban!=='lam-bai')kiem(c);saiKhiDoi(c);
+  }else if(b.parentNode.classList.contains('nut2')){
+    if(khoa||c.dataset.xong)return;
+    boTo(c);b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('chon',x===b)});saiKhiDoi(c);
+  }else if(b.classList.contains('kt'))kiem(c);
+  else if(b.classList.contains('hd')){to(c,true);c.querySelector('.bao').textContent='Đáp án: '+chuDA(c.dataset.loai,c.dataset.da)}
+  else if(b.classList.contains('lgb'))moLG(c,c.querySelector('.lg').hidden);
+  else if(b.classList.contains('tex')){var t='\\begin{ex}'+b.dataset.tex+'\n\\end{ex}';
+    var ok=function(){b.textContent='Đã chép ✓';setTimeout(function(){b.textContent='Chép mã LaTeX'},1500)};
+    var tay=function(){var a=tao('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()};
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,tay);else tay()}
+});
+than.addEventListener('input',function(ev){var c=ev.target.closest('.cau');if(c){boTo(c);saiKhiDoi(c)}});
+than.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.tagName==='INPUT'){var c=ev.target.closest('.cau');if(c&&c.dataset.da!==undefined&&D.ban!=='lam-bai')kiem(c)}});
+function moLG(c,mo){var g=c.querySelector('.lg'),b=c.querySelector('.lgb');if(!g)return;g.hidden=!mo;b.textContent=mo?'Ẩn lời giải':'Xem lời giải';b.setAttribute('aria-expanded',mo)}
+function kiem(c){var bao=c.querySelector('.bao');
+  if(!daLam(c)||(c.dataset.loai==='tf'&&/-/.test(lay(c)))){bao.textContent='Em trả lời đủ rồi bấm Kiểm tra nhé.';return}
+  var ok=dungHet(c);to(c,D.ban==='luyen-tap');
+  bao.textContent=ok?'✓ Chính xác!':D.ban==='luyen-tap'?'✗ Chưa đúng. Đáp án: '+chuDA(c.dataset.loai,c.dataset.da):'✗ Chưa đúng, em thử lại.';
+  if(D.ban==='luyen-tap'){c.dataset.xong=ok?'dung':'sai';moLG(c,true)}
+  saiKhiDoi(c)}
+/* ===== Bài giảng ===== */
+function baiGiang(){
+  var het=nut('Hiện tất cả lời giải',function(){var mo=het.getAttribute('aria-pressed')!=='true';het.setAttribute('aria-pressed',mo);het.textContent=mo?'Ẩn tất cả lời giải':'Hiện tất cả lời giải';CAU.forEach(function(c){moLG(c,mo)})});
+  than.prepend(bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}));
+}
+function bangSo(f){var d=tao('nav','bangso'),truoc='';d.setAttribute('aria-label','Danh sách câu');var p=0;
+  CAU.forEach(function(c){if(c.dataset.loai!==truoc){truoc=c.dataset.loai;p++;d.append(tao('i','',['','I','II','III','IV','V','VI'][p]))}
+    var b=nut(c.querySelector('.so').textContent.replace('Câu ',''),function(){f(c)},d);b.dataset.c=c.dataset.n;b.setAttribute('aria-label','Phần '+p+' câu '+b.textContent)});
+  return d}
+function nutSo(c){return than.querySelector('.bangso [data-c="'+c.dataset.n+'"]')}
+/* ===== Luyện tập ===== */
+function luyenTap(){
+  var st=doc()||{i:0,v:{},x:{}},bs=bangSo(function(c){den(CAU.indexOf(c))}),dem=tao('span');
+  than.prepend(bs);cc.append(dem);
+  nut('Làm lại',function(){try{localStorage.removeItem(KHOA)}catch(e){}location.reload()});
+  document.querySelectorAll('.phan').forEach(function(h){h.hidden=true});
+  var d=tao('div','dieu');nut('← Câu trước',function(){den(i-1)},d,'nutto');nut('Câu sau →',function(){den(i+1)},d,'nutto');than.append(d);
+  CAU.forEach(function(c){dat(c,st.v[c.dataset.n]);if(st.x[c.dataset.n]){c.dataset.xong=st.x[c.dataset.n];to(c,true);moLG(c,true);var n=c.querySelector('input');if(n)n.readOnly=true}});
+  var i=Math.min(st.i||0,CAU.length-1);
+  function cap(){var x=0,y=0;CAU.forEach(function(c){var b=nutSo(c),k=c.dataset.xong;b.classList.toggle('dung',k==='dung');b.classList.toggle('sai',k==='sai');b.classList.toggle('nay',CAU[i]===c);if(k){y++;x+=k==='dung'}});dem.textContent='Đúng '+x+'/'+y+' · đã làm '+y+'/'+CAU.length}
+  function luu(){st={i:i,v:{},x:{}};CAU.forEach(function(c){st.v[c.dataset.n]=lay(c);if(c.dataset.xong)st.x[c.dataset.n]=c.dataset.xong});ghi(st)}
+  function den(k){if(k<0||k>=CAU.length)return;i=k;CAU.forEach(function(c,j){c.hidden=j!==i});d.children[0].disabled=i===0;d.children[1].disabled=i===CAU.length-1;cap();luu()}
+  saiKhiDoi=function(c){if(c.dataset.xong){var n=c.querySelector('input');if(n)n.readOnly=true}cap();luu()};
+  den(i)}
+/* ===== Làm bài ===== */
+function lamBai(){
+  var st=doc()||{},dh=tao('span','dongho'),gio;cc.append(dh);
+  var bs=bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}),kq=tao('div','the'),dau=tao('form','the'),nop;
+  kq.hidden=true;
+  dau.innerHTML='<h2>Thông tin thí sinh</h2><label>Họ và tên<input name="ten" required maxlength="80" autocomplete="name"></label><label>Lớp<input name="lop" required maxlength="20"></label><p></p><button class="nutto">Bắt đầu làm bài</button>';
+  dau.querySelector('p').textContent='Thời gian '+D.phut+' phút, tính từ lúc bấm Bắt đầu. Hết giờ bài tự nộp. Tải lại trang không mất bài.'+(D.gas?' Họ tên, lớp và bài làm được gửi về bảng điểm của giáo viên.':'');
+  than.prepend(dau,kq,bs);
+  nop=nut('Nộp bài',function(){var t=CAU.filter(function(c){return !daLam(c)}).length;
+    if(!nop.dataset.hoi){nop.dataset.hoi=1;nop.textContent=(t?'Còn '+t+' câu trống. ':'')+'Bấm lần nữa để nộp';setTimeout(function(){delete nop.dataset.hoi;nop.textContent='Nộp bài'},5000);return}
+    ketThuc()},than,'nutto');
+  function hien(m){[].forEach.call(than.children,function(x){if(x!==dau&&x!==kq)x.hidden=!m});dau.hidden=m}
+  function tick(){var c=Math.ceil((st.het-Date.now())/1000);if(c<=0){dh.textContent='HẾT GIỜ';ketThuc();return}
+    dh.textContent=('0'+Math.floor(c/60)).slice(-2)+':'+('0'+c%60).slice(-2)}
+  function chay(){hien(true);CAU.forEach(function(c){dat(c,(st.v||{})[c.dataset.n])});CAU.forEach(dau1);gio=setInterval(tick,500);tick()}
+  function dau1(c){nutSo(c).classList.toggle('day',daLam(c))}
+  function gom(){var v={};CAU.forEach(function(c){v[c.dataset.n]=lay(c)});return v}
+  saiKhiDoi=function(c){dau1(c);st.v=gom();ghi(st)};
+  dau.addEventListener('submit',function(ev){ev.preventDefault();st={ten:dau.ten.value.trim(),lop:dau.lop.value.trim(),het:Date.now()+D.phut*6e4,bat:Date.now(),luot:Date.now().toString(36)+Math.random().toString(36).slice(2,9),v:{}};if(!st.ten||!st.lop)return;ghi(st);chay()});
+  function khoaBai(){khoa=true;clearInterval(gio);dh.textContent='ĐÃ NỘP';nop.hidden=true;CAU.forEach(function(c){c.querySelectorAll('input,textarea').forEach(function(x){x.readOnly=true})})}
+  function ketThuc(){if(st.nop)return;st.v=gom();st.nop=Date.now();ghi(st);khoaBai();cham()}
+  function ra(o){st.kq=o;ghi(st);kq.hidden=false;kq.textContent='';
+    kq.append(tao('h2','','Kết quả của '+st.ten+' ('+st.lop+')'));
+    var f=function(x){return (Math.round(x*100)/100).toLocaleString('vi-VN')};
+    kq.append(tao('p','diem',f(o.diem)+' / '+f(o.tong)+' điểm'));
+    if(o.tong>0&&o.tong!==10)kq.append(tao('p','','Quy về thang 10: '+f(o.diem/o.tong*10)));
+    if(D.coTuLuan)kq.append(tao('p','','Chưa gồm phần tự luận, thầy cô chấm riêng.'));
+    CAU.forEach(function(c){var r=(o.cau||{})[c.dataset.n],b=nutSo(c);if(r===undefined)return;b.classList.remove('day');b.classList.add(r==='dung'?'dung':'sai');
+      if(c.dataset.da!==undefined)to(c,true);else if(c.dataset.loai==='mc'){var p=c.querySelector('.p.chon');if(p)p.classList.add(r==='dung'?'dung':'sai')}});
+    kq.scrollIntoView()}
+  function cho(x,lai){kq.hidden=false;kq.textContent='';kq.append(tao('p','',x));if(lai)nut('Gửi lại',cham,kq,'nutto')}
+  var dang=false;
+  function cham(){
+    if(!D.gas){var o={diem:0,tong:0,cau:{}},m={mc:.25,tf:1,sa:.5,tl:0};CAU.forEach(function(c){var l=c.dataset.loai,s=diemCau(l,st.v[c.dataset.n]||'',c.dataset.da);o.diem+=s;o.tong+=m[l];if(l!=='tl')o.cau[c.dataset.n]=s===m[l]?'dung':'sai'});ra(o);return}
+    if(dang)return;dang=true;cho('Đang gửi bài…');
+    /* text/plain để trình duyệt không hỏi trước (preflight), Apps Script không trả lời loại yêu cầu đó */
+    fetch(D.gas,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ma:D.ma,ten:st.ten,lop:st.lop,luot:st.luot,giay:Math.round((st.nop-st.bat)/1000),v:st.v})})
+    .then(function(r){return r.json()}).then(function(o){dang=false;if(o.loi)cho('Máy chủ báo: '+o.loi+'. Em báo thầy cô, bài vẫn được giữ trên máy này.',true);else ra(o)})
+    .catch(function(){dang=false;cho('Chưa gửi được, có thể do mạng. Em giữ nguyên trang này, bài sẽ tự gửi lại khi có mạng.',true)})}
+  window.addEventListener('online',function(){if(st.nop&&!st.kq)cham()});
+  if(st.nop){chay();khoaBai();if(st.kq)ra(st.kq);else cham()}else if(st.het)chay();else hien(false)}
+/* ===== Trình chiếu ===== */
+function trinhChieu(){
+  var i=0,co=1.5,dem=tao('span'),net={},cv=tao('canvas'),but=false,g;cv.id='ve';than.append(cv);
+  var t=nut('◀',function(){den(i-1)});t.setAttribute('aria-label','Câu trước');cc.append(dem);
+  var s=nut('▶',function(){den(i+1)});s.setAttribute('aria-label','Câu sau');
+  nut('A−',function(){cỡ(-.15)});nut('A+',function(){cỡ(.15)});
+  var b=nut('Bút',function(){but=!but;b.setAttribute('aria-pressed',but);cv.classList.toggle('bat',but)});b.setAttribute('aria-pressed',false);
+  nut('Xóa nét',function(){net[i]=[];ve()});
+  var dhb=nut('Bấm giờ',function(){if(g){clearInterval(g);g=null;dhb.textContent='Bấm giờ';return}var h=Date.now()+12e4;g=setInterval(function f(){var c=Math.max(0,Math.ceil((h-Date.now())/1000));dhb.textContent=Math.floor(c/60)+':'+('0'+c%60).slice(-2);if(!c){clearInterval(g);g=null;dhb.textContent='Hết giờ'}},250)});
+  nut('Toàn màn hình',function(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen()});
+  function cỡ(d){co=Math.min(3,Math.max(.8,co+d));document.body.style.setProperty('--co',co);setTimeout(ve,60)}
+  function den(k){if(k<0||k>=CAU.length)return;CAU[i].classList.remove('nay');i=k;CAU[i].classList.add('nay');than.scrollTop=0;dem.textContent=(i+1)+'/'+CAU.length;ve()}
+  function ve(){var w=than.clientWidth,h=Math.max(than.clientHeight,CAU[i].offsetHeight+20),r=window.devicePixelRatio||1;cv.style.width=w+'px';cv.style.height=h+'px';cv.width=w*r;cv.height=h*r;var x=cv.getContext('2d');x.scale(r,r);x.strokeStyle='#C62828';x.lineWidth=3;x.lineCap=x.lineJoin='round';(net[i]||[]).forEach(function(n){x.beginPath();n.forEach(function(p,j){j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])});x.stroke()})}
+  var dangVe=null;
+  cv.addEventListener('pointerdown',function(e){if(!but)return;cv.setPointerCapture(e.pointerId);dangVe=[[e.offsetX,e.offsetY]];(net[i]=net[i]||[]).push(dangVe)});
+  cv.addEventListener('pointermove',function(e){if(dangVe){dangVe.push([e.offsetX,e.offsetY]);ve()}});
+  ['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){dangVe=null})});
+  document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key==='PageDown')den(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')den(i-1)});
+  window.addEventListener('resize',ve);than.addEventListener('click',function(){setTimeout(ve,30)});den(0)}
+({'bai-giang':baiGiang,'luyen-tap':luyenTap,'lam-bai':lamBai,'trinh-chieu':trinhChieu})[D.ban]();
+})();
+
+</script>
+</body>
+</html>
